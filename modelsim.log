@@ -1,0 +1,79 @@
+Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# do sim/run.do
+# Start time: 23:53:13 on Dec 02,2026
+# vlog rtl/trials_world.v rtl/trials_pilot.v rtl/pilot_sqrt.v rtl/trials_flight.v rtl/trials_paths.v rtl/trials_raster.v rtl/crater_scan.v rtl/terrain_scan.v rtl/landing_check.v 
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# -- Compiling module trials_world
+# -- Compiling module trials_pilot
+# -- Compiling module pilot_sqrt
+# -- Compiling module trials_flight
+# -- Compiling module trials_paths
+# -- Compiling module trials_raster
+# -- Compiling module crater_scan
+# -- Compiling module terrain_scan
+# -- Compiling module landing_check
+# 
+# Top level modules:
+# 	trials_world
+# 	trials_raster
+# End time: 23:53:14 on Dec 02,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 23:53:14 on Dec 02,2026
+# vlog -sv sim/tb_final.v 
+# -- Compiling module tb_final
+# 
+# Top level modules:
+# 	tb_final
+# End time: 23:53:14 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop work.tb_final 
+# Start time: 23:53:14 on Dec 02,2026
+# Loading sv_std.std
+# Loading work.tb_final
+# Loading work.trials_world
+# Loading work.trials_paths
+# Loading work.crater_scan
+# Loading work.terrain_scan
+# Loading work.landing_check
+# Loading work.trials_pilot
+# Loading work.pilot_sqrt
+# Loading work.trials_flight
+# Loading work.trials_raster
+# ** Warning: (vsim-3017) sim/tb_final.v(16): [TFMPC] - Too few port connections. Expected 21, found 15.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_final/dut File: rtl/trials_world.v
+# ** Warning: (vsim-3722) sim/tb_final.v(16): [TFMPC] - Missing connection for port 'home'.
+# ** Warning: (vsim-3722) sim/tb_final.v(16): [TFMPC] - Missing connection for port 'pickup'.
+# ** Warning: (vsim-3722) sim/tb_final.v(16): [TFMPC] - Missing connection for port 'thrust'.
+# ** Warning: (vsim-3722) sim/tb_final.v(16): [TFMPC] - Missing connection for port 'landing_speed_ok'.
+# ** Warning: (vsim-3722) sim/tb_final.v(16): [TFMPC] - Missing connection for port 'side_jet'.
+# ** Warning: (vsim-3722) sim/tb_final.v(16): [TFMPC] - Missing connection for port 'pad_half_width'.
+# ** Warning: (vsim-3017) rtl/crater_scan.v(27): [TFMPC] - Too few port connections. Expected 14, found 12.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_final/dut/scanner/scan File: rtl/terrain_scan.v
+# ** Warning: (vsim-3722) rtl/crater_scan.v(27): [TFMPC] - Missing connection for port 'profile_y'.
+# ** Warning: (vsim-3722) rtl/crater_scan.v(27): [TFMPC] - Missing connection for port 'surface_hit'.
+# PASS raster level=1 pixels=76800
+# PASS raster level=2 pixels=76800
+# PASS raster level=3 pixels=76800
+# PASS raster level=4 pixels=76800
+# PASS raster level=5 pixels=76800
+# PASS level=1 interference=0 outbound=1516 return=1214 pad=1 hold=0 divert=0 fuel=27796
+# PASS level=2 interference=0 outbound=1834 return=2261 pad=1 hold=0 divert=0 fuel=12152
+# PASS level=3 interference=0 outbound=2214 return=2318 pad=1 hold=0 divert=0 fuel=7760
+# PASS level=4 interference=0 outbound=1839 return=2034 pad=1 hold=0 divert=0 fuel=14220
+# PASS level=5 interference=0 outbound=2229 return=1962 pad=1 hold=0 divert=0 fuel=11368
+# PASS level=1 interference=1 outbound=1516 return=1390 pad=2 hold=1 divert=1 fuel=29188
+# PASS level=2 interference=1 outbound=1834 return=1070 pad=2 hold=1 divert=1 fuel=29104
+# PASS level=3 interference=1 outbound=2214 return=1544 pad=2 hold=1 divert=1 fuel=20336
+# PASS level=4 interference=1 outbound=1839 return=1118 pad=2 hold=1 divert=1 fuel=28368
+# PASS level=5 interference=1 outbound=2229 return=1665 pad=2 hold=1 divert=1 fuel=18812
+# PASS all 10 flight scenarios and 5 raster frames
+# ** Note: $finish    : sim/tb_final.v(129)
+#    Time: 65359500 ns  Iteration: 1  Instance: /tb_final
+# Break in Module tb_final at sim/tb_final.v line 129
+# Stopped at sim/tb_final.v line 129
+# End time: 23:54:45 on Dec 02,2026, Elapsed time: 0:01:31
+# Errors: 0, Warnings: 10

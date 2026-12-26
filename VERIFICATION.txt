@@ -1,0 +1,11 @@
+Lunar Scout five-mission verification
+
+Quartus Prime Lite 18.1: fit successful. RAM blocks 240/397 (60%), 157 free.
+Block memory bits: 1,820,930 / 4,065,280 (45%).
+Worst setup slack: +4.475 ns. Worst hold slack: +0.122 ns.
+
+ModelSim Intel FPGA Edition 10.5b: all five raster frames and ten flights passed.
+For each level, the test covers manual outbound pickup, auto return with clear
+pads, and a return with a diversion, both pads blocked, and alternate reopening.
+The testbench and outbound vectors are in sim. Run vsim -c -do sim/run.do from
+the project root. The test does not include physical board playtesting.
